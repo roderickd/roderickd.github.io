@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "e": "AQAB",
+      "kid": "openepic-vituity-2024",
+      "kty": "RSA",
+      "n": "wukccn6S9Xm1BXlf_0Us_9FvW02QtC163ItkXzfi-Sbg7kONlO6R-e0Ut8nBydnnufKg96TLXJAmpYpr8WCmMGuknGGC5HU7zk6g_w0Zg-A38N3ItCIo3NrY6iUBQf6JStmG62NG5wkpwvTabQrkdqc40jmtOpvOL_Hw1GhAODdtrBbm8cQ7jJvse3kpSk2FdcUpQr-UpVTStw7I54l2P37pRgpC4325qAzoQQNCPE_IhU0tAYz1EJdhp8txzmC2N_NHXKf-sQhyKeHx-bDpblbvJaw0g3K0C31socX9Qgl0NsQM8sFG3eC4GAfuX29IkEB6fcRZGJhU8_tDLvDDlw",
+      "use": "sig",
+      "alg": "RS384"
+    }
+  ]
+}
